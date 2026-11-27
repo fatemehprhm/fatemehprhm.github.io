@@ -1,5 +1,10 @@
 jobs:
   - id: argos
+    period:December 2025 - Present
+    title: Robotics R^D Engineer
+    company: Ravand Robotics
+
+  - id: argos
     period: Oct 2022 - July 2025
     title: Software Developer
     company: Argos (Remote | Germany)
