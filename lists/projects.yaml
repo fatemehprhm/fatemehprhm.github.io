@@ -11,12 +11,6 @@ projects:
     description: Developed a 3D drone swarm coordination system with optimal path planning algorithms for collision-free multi-UAV management in drone show.
     tags: [MATLAB, Optimal Control, Swarm Robotics]
 
-  - id: voice-controlled-uav
-    image: ../images/uav1.png
-    title: UAV Control and Navigation with Speech Recognition
-    description: Voice-controlled UAV for object tracking using OpenAI Whisper and object detection.
-    tags: [Python, OpenAI Whisper, Object Detection, ROS2, RNN, Sahi]
-
   - id: 3d-printer
     image: ../images/printer2.jpeg
     title: Custom 3D Printer Development
