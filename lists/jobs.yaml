@@ -3,6 +3,7 @@ jobs:
     period: December 2025 - Present
     title: Robotics R&D Engineer
     company: Ravand Robotics
+    description: Built GNSS-denied indoor localization with visual-inertial odometry.
 
   - id: argos
     period: Oct 2022 - July 2025
